@@ -1,0 +1,442 @@
+
+/* =====================================
+   Eventora Login Page
+   Theme: Midnight & Amber
+===================================== */
+
+:root {
+    --primary-bg: #151B2B;
+    --secondary-bg: #1D2638;
+    --card-bg: #242C3D;
+
+    --amber: #F5A623;
+    --amber-hover: #E39613;
+
+    --text-primary: #F8FAFC;
+    --text-secondary: #AAB4C5;
+
+    --border-color: #3A455B;
+    --danger-bg: rgba(239, 68, 68, 0.12);
+    --danger-border: rgba(239, 68, 68, 0.4);
+}
+
+
+/* General */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--primary-bg);
+    color: var(--text-primary);
+}
+
+
+/* =====================================
+   Navbar
+===================================== */
+
+.navbar {
+    background: rgba(21, 27, 43, 0.96);
+    border-bottom: 1px solid var(--border-color);
+    padding: 15px 0;
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--text-primary);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.navbar-brand:hover {
+    color: var(--amber);
+}
+
+.brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: var(--amber);
+    color: var(--primary-bg);
+
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    font-weight: 500;
+    padding: 9px 16px !important;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--amber) !important;
+    background: rgba(245, 166, 35, 0.09);
+}
+
+
+/* =====================================
+   Login Page Background
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 115px 20px 45px;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(69, 129, 190, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(245, 166, 35, 0.08),
+            transparent 35%
+        ),
+        var(--primary-bg);
+}
+
+
+/* =====================================
+   Login Card
+===================================== */
+
+.login-container {
+    width: 100%;
+    max-width: 470px;
+
+    padding: 42px 40px;
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =====================================
+   Login Header
+===================================== */
+
+.login-header {
+    margin-bottom: 32px;
+}
+
+.login-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    background: rgba(245, 166, 35, 0.12);
+    border: 1px solid rgba(245, 166, 35, 0.25);
+
+    border-radius: 18px;
+
+    color: var(--amber);
+    font-size: 32px;
+}
+
+.login-title {
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   Form
+===================================== */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-label {
+    display: block;
+
+    color: #E5EAF2;
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 10px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+
+    color: var(--text-secondary);
+    font-size: 17px;
+
+    pointer-events: none;
+}
+
+
+/* Input Fields */
+
+.custom-input {
+    width: 100%;
+    height: 52px;
+
+    padding: 12px 16px 12px 46px;
+
+    background: var(--secondary-bg);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    transition: 0.25s ease;
+}
+
+.custom-input::placeholder {
+    color: #7F8BA0;
+}
+
+.custom-input:focus {
+    background: var(--secondary-bg);
+    color: var(--text-primary);
+
+    border-color: var(--amber);
+
+    box-shadow:
+        0 0 0 3px rgba(245, 166, 35, 0.12);
+
+    outline: none;
+}
+
+
+/* =====================================
+   Password Toggle
+===================================== */
+
+.password-input {
+    padding-right: 95px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 6px 8px;
+
+    background: transparent;
+    border: none;
+
+    color: var(--amber);
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: #FFD078;
+}
+
+.password-toggle i {
+    font-size: 15px;
+}
+
+
+/* =====================================
+   Login Button
+===================================== */
+
+.login-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    height: 52px;
+    margin-top: 12px;
+
+    background: var(--amber);
+    color: #151B2B;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: 0.25s ease;
+}
+
+.login-btn:hover {
+    background: var(--amber-hover);
+    color: #151B2B;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(245, 166, 35, 0.18);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   Error / Status Message
+===================================== */
+
+.error-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    padding: 13px 15px;
+    margin-bottom: 24px;
+
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    border-radius: 9px;
+
+    color: #FCA5A5;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.error-message i {
+    margin-top: 2px;
+}
+
+
+/* =====================================
+   Footer
+===================================== */
+
+.login-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin-bottom: 20px;
+}
+
+.login-footer p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    color: var(--text-secondary);
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+.login-footer p i {
+    color: var(--amber);
+}
+
+.login-footer span {
+    color: #7F8BA0;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   Mobile Responsive
+===================================== */
+
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .login-page {
+        padding: 100px 15px 30px;
+    }
+
+    .login-container {
+        padding: 32px 22px;
+        border-radius: 14px;
+    }
+
+    .login-icon {
+        width: 62px;
+        height: 62px;
+        font-size: 28px;
+    }
+
+    .login-title {
+        font-size: 26px;
+    }
+
+    .login-subtitle {
+        font-size: 14px;
+    }
+
+    .custom-input {
+        height: 50px;
+    }
+
+    .login-btn {
+        height: 50px;
+    }
+}
